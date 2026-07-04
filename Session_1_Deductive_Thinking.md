@@ -1,5 +1,5 @@
 # Session 1: Deductive Thinking Foundations
-**Date:** July 2024  
+
 **Focus:** Understanding Deduction, Risk Prioritization, and Three Lines Model  
 **Duration:** ~60 minutes
 
@@ -113,7 +113,7 @@ If Auditor doesn't report
 
 3rd: Who bears the consequence?
      → Client (governance gap exists)
-     → Kemenkeu/Itjen (reputation risk)
+     → Organization (reputation risk)
 ```
 
 ### Communication Strategy (Practical Order)
